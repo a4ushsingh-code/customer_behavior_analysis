@@ -1,6 +1,6 @@
 # Customer Shopping Behavior Analysis
  
-An end-to-end analytics project that examines 3,900 retail purchases to uncover spending patterns, customer segments, product preferences, and subscription behavior. The project combines Python for data preparation, PostgreSQL for structured business analysis, and Power BI for interactive reporting.
+An end-to-end analytics project that examines 3,900 retail purchases to uncover spending patterns, customer segments, product preferences, and subscription behavior. The project combines Python for data preparation, MYSQL for structured business analysis, and Power BI for interactive reporting.
  
 ## Business Problem
  
@@ -49,7 +49,7 @@ Missing values were found in the Review Rating column (37 records).
  
 ### 2. Analysis (SQL)
  
-Ten business questions were answered with PostgreSQL queries:
+Ten business questions were answered with MYSQL queries:
  
 | # | Question | Technique |
 |---|---|---|
@@ -95,7 +95,7 @@ An interactive dashboard with filters for subscription status, gender, category,
  
 - **Python:** pandas, NumPy, Jupyter Notebook
 - **Database:** PostgreSQL
-- **SQL:** PostgreSQL (CTEs, window functions, subqueries)
+- **SQL:** MYSQL (CTEs, window functions, subqueries)
 - **Visualization:** Power BI
 - **Version control:** Git and GitHub
  
@@ -110,8 +110,8 @@ An interactive dashboard with filters for subscription status, gender, category,
    ```bash
    pip install pandas numpy sqlalchemy psycopg2-binary jupyter
    ```
-3. Run `Customer_Shopping_Behavior_Analysis.ipynb` to clean the data and load it into PostgreSQL. Update the database connection settings to match your environment.
-4. Run the queries in `customer_behavior_sql_queries.sql` against the `customer` table in PostgreSQL.
+3. Run `Customer_Shopping_Behavior_Analysis.ipynb` to clean the data and load it into MYSQL. Update the database connection settings to match your environment.
+4. Run the queries in `customer_behavior_sql_queries.sql` against the `customer` table in MYSQL.
 5. Open `customer_behavior_dashboard.pbix` in Power BI Desktop.
  
 ## Author
